@@ -28,6 +28,7 @@ Typ deze in een terminal in de map van het project (in een codespace: `/workspac
 | --- | --- |
 | `update` | Spel stoppen, nieuwste versie ophalen, zo nodig installeren en opnieuw starten (zelfde als `yarn update`) |
 | `yarn start` | Het spel starten: server en client samen. Een spel dat nog draait, stopt eerst. Stoppen met `Ctrl+C` |
+| `yarn start:quest` | Zoals `yarn start`, maar start ook de Quest Helper-bridge mee (eerst eenmalig `bash scripts/quest-helper-setup.sh` uitvoeren, met Java 21) |
 | `yarn stop` | Een draaiend spel stoppen, ook uit een andere terminal |
 | `yarn server` | Alleen de gameserver starten |
 | `yarn client` | Alleen de browserclient starten |

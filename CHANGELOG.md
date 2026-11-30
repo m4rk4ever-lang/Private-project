@@ -106,6 +106,7 @@ Indeling per versie:
 - Avonturiers met een tas vol dubbele spullen (acht dezelfde staffs, tientallen gesmede axes) bleven uren bij een bank staan zonder iets te doen. Ze houden nu één exemplaar van elk stuk uitrusting en gereedschap; de rest gaat naar de bank of de GE. Kan de bank toch niets aannemen, dan staat dat in hun log en gaan ze verder met een klus.
 
 ### Toegevoegd
+- Nieuw commando `yarn start:quest`: start de server, de client en de Quest Helper-bridge in één keer, in één terminalvenster. `yarn start` blijft ongewijzigd.
 - Elke clan onthoudt nu wat zijn leden met een klus verdienen en hoe vaak die vastloopt, ook na een herstart. Avonturiers kiezen geld verdienen op wat hun clan gemeten heeft in plaats van op een gok, en proberen minder vaak iets nieuws.
 - Avonturiers kennen nu de agility-daken van Pollnivneach, Rellekka en Ardougne, betere botten voor Prayer en hogere potions voor Herblore.
 - De botlogs melden nu elke bot die de server langer dan een halve seconde ophoudt, met wat hij op dat moment deed. Zo is te zien waardoor de server na een herstart hapert.
