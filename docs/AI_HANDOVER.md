@@ -5,6 +5,14 @@ eerst [`AI_Constitution.md`](https://github.com/m4rk4ever-lang/private-project/b
 
 ---
 
+## 02-12-2026: eerste run op de Mac (30-11), een verse start (branch `analysis/mac-30-11`)
+
+- **Logs:** 30-11 13:17-14:18 UTC (53 min): `8961a81` (#75-#82), daarna `8692e25` met de Quest Helper-bridge.
+- **Verse start:** de saves (`server/data/saves`: spelers, clankennis) zijn niet meegekomen van de codespace. Total level mediaan −381 per bot, vermogen bij 55 van 60 anders, clankennis 10-15 i.p.v. 40. Er is geen backup (`saves:push` weigert bij een publieke repo). Cijfers niet vergelijkbaar met 23-11.
+- **Nieuw zichtbaar:** 12 doden in 53 min, alle zonder eten, bijna alle bij lage combat: White Wolf Mountain (4), dark wizards bij Draynor en Varrock (4). Routes en plekken houden geen rekening met agressieve NPC's boven het combat level.
+- **Quests met bridge:** 1 van 11 gehaald; 2× dood onderweg.
+- **Details:** [analysis/2026-12-02-validatie-mac-30-11.md](analysis/2026-12-02-validatie-mac-30-11.md).
+
 ## 24-11-2026 16:00: stand na de sessie (lead), open werk
 
 - **Gemerged vandaag:** #75 Barrows-gang, #76 mithril 55, #77 eten mee bij combat, #78 Farming wieden, #79 Construction-portaal, #80 tierkeuze op gemeten OSRS-XP/gp, #81 Sailing stap 1 (meten).
